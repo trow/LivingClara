@@ -55,7 +55,7 @@ CHAIN IF WEIGHT #-1 ~Global("YF_RoseClara","GLOBAL",2) Global("YF_RoseLibrary","
 == YF_clarj IF ~IfValidForPartyDialog("Anomen") Global("YF_LordAndLadyDelryn","GLOBAL",5)~ THEN @18 /*Do not fret, my lord. I hardly intend to bring her home for tea. However, a true noble must be charitable toward the lower classes. *whisper* Throw them a bit of kindness and they will love us desperately.*/
 == YF_clarj @19 /*Thank you, Terl. Tell Rose I will be there as quickly as I can.*/
 == TERL @20 /*Of course, it was my pleasure.*/
-DO ~SetGlobal("YF_RoseClara","GLOBAL",3) AddJournalEntry(@1000,USER) ActionOverride("Terl",EscapeArea())~ /*A Request From Rose Bouquet
+DO ~SetGlobal("YF_RoseClara","GLOBAL",3) SetGlobal("ANanomengirl","GLOBAL",2) AddJournalEntry(@1000,USER) ActionOverride("Terl",EscapeArea())~ /*A Request From Rose Bouquet
 
 Clara has received a letter from Rose Bouquet in the Bridge District. Next time we're in the area, we should speak with Rose and find out what she wants. It may be lucrative.*/
 EXIT
