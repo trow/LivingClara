@@ -52,7 +52,7 @@ Por desgracia, su felicidad conyugal no duró mucho. Cuando los parientes lejano
 
 Muchos grandes caballeros cabalgaron hacia el norte para derrotar a los bandidos y rescatar a su noble prisionera, pero aunque decenas de bandidos fueron abatidos y la mayor parte de la fortuna de Argrim fue recuperada, Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Argrim nunca volvió a ser vista.~
 
-@78 /*If Clara marries Anomen*/ = ~Tras dejar la compañía de <CHARNAME>, Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn regresó a la finca Delryn con su esposo, Anomen, y juntos trabajaron para reconstruir la fortuna familiar. La suerte parecía acompañar a la pareja allá donde iban, pues todos sus principales rivales comerciales se retiraron o murieron repentinamente. En un año, liquidaron sus deudas y comenzaron a acumular su pequeña fortuna. Muchos predijeron que Caroline y su esposo convertirían las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
+@78 /*If Clara marries Anomen*/ = ~Tras dejar la compañía de <CHARNAME>, Lady Caroline Louisa Audrey Rosanna Alexandra Delryn regresó a la finca Delryn con su esposo, Anomen, y juntos trabajaron para reconstruir la fortuna familiar. La suerte parecía acompañar a la pareja allá donde iban, pues todos sus principales rivales comerciales se retiraron o murieron repentinamente. En un año, liquidaron sus deudas y comenzaron a acumular su pequeña fortuna. Muchos predijeron que Caroline y su esposo convertirían las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
 
 Efectivamente, así fue. Durante la década siguiente, Lord y Lady Delryn se convirtieron en dos de los comerciantes más ricos y poderosos de Athkatla. Mientras su esposo se centraba en elevar a su familia a nuevas cotas, Lady Caroline gobernaba su hogar con mano de hierro, apoyando las empresas de Anomen como amiga y confidente. Era la anfitriona perfecta: grácil, educada y la reina de todo baile, y pronto la Finca Delryn se convirtió en el lugar donde las personas importantes se reunían y se dejaban ver.
 
@@ -60,23 +60,23 @@ Tales secretos se pronunciaban entre esos muros, tales negocios se cerraban, y s
 
 @79 /*If Clara married Cor & he and Anomen are dead*/ = ~Tras dejar la compañía de <CHARNAME>, Clara regresó a la finca Delryn para reconstruir la fortuna de su difunto esposo. La suerte parecía acompañar a la mujer allá donde iba, pues cada rival comercial importante se retiró o murió repentinamente, y en un año liquidó las deudas de su esposo y comenzó a acumular su pequeña fortuna. Muchos predijeron que convertiría las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
 
-Sin embargo, no fue así. Exactamente tres años después de su regreso, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn nunca volvió a ser vista.~
+Sin embargo, no fue así. Exactamente tres años después de su regreso, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Delryn nunca volvió a ser vista.~
 
 @80 /*If Clara marries Cor and he and Anomen are alive*/ = ~Tras dejar la compañía de <CHARNAME>, Clara regresó junto a su esposo, Cor, y vivió el resto de sus días en un matrimonio feliz. Por desgracia, esto solo duró tres breves meses antes de que él muriera plácidamente en su sueño y dejara a su afligida viuda a cargo del hogar.
 
 Con el hijo de Cor, Anomen, continuamente ausente del hogar, Clara reconstruyó la fortuna de su esposo con encanto y gracia. La suerte parecía acompañarla allá donde iba, pues cada rival comercial importante se retiraba o moría repentinamente; en un año, liquidó las deudas de su esposo y comenzó a acumular su pequeña fortuna. Muchos predijeron que convertiría las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
 
-Sin embargo, no fue así. Exactamente tres años después de la muerte de su esposo, vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn nunca volvió a ser vista.~
+Sin embargo, no fue así. Exactamente tres años después de la muerte de su esposo, vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Delryn nunca volvió a ser vista.~
 
 @81 /*If Clara marries Cor and Anomen only is dead*/ = ~Tras dejar la compañía de <CHARNAME>, Clara regresó junto a su esposo, Cor, y vivió el resto de sus días en un matrimonio feliz. Por desgracia, esto solo duró tres breves meses. El hombre murió plácidamente en su sueño y dejó todo lo que poseía a su afligida viuda.
 
 Sin embargo, a pesar de su dolor, Lady Delryn se hizo cargo del negocio de su esposo, y la suerte parecía acompañar cada paso de la mujer. Cada uno de sus principales rivales comerciales se retiró o murió repentinamente, y en un año liquidó las deudas de su esposo y comenzó a acumular su pequeña fortuna. Muchos predijeron que convertiría las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
 
-Sin embargo, no fue así. Exactamente tres años después de la muerte de su esposo, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn nunca volvió a ser vista.~
+Sin embargo, no fue así. Exactamente tres años después de la muerte de su esposo, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Delryn nunca volvió a ser vista.~
 
 @82 /*If Clara marries Cor and he's dead but Anomen is alive*/ = ~Tras dejar la compañía de <CHARNAME>, Clara regresó a la finca Delryn. Con el hijo de Cor, Anomen, continuamente ausente, Clara reconstruyó la fortuna de su esposo con encanto y gracia. La suerte parecía sonreír a la mujer, pues cada rival comercial importante se retiró o murió repentinamente, y en un año liquidó las deudas de su esposo y comenzó a acumular su pequeña fortuna. Muchos predijeron que pronto convertiría las posesiones Delryn en un imperio comercial lo bastante grande como para rivalizar con cualquier otro en Amn.
 
-Sin embargo, no fue así. Exactamente tres años después de su regreso, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn nunca volvió a ser vista.~
+Sin embargo, no fue así. Exactamente tres años después de su regreso, la mujer vendió todo lo que no pudo llevar consigo, y Lady Caroline Louisa Audrey Rosanna Alexandra Delryn nunca volvió a ser vista.~
 
 @83 /*New Anomen epilogue if he married Clara*/ = ~Tras dejar la compañía de <CHARNAME>, Anomen regresó a la finca Delryn con su esposa, Lady Caroline, y juntos trabajaron para reconstruir la fortuna de su familia. La suerte acompañó a la pareja en cada empresa, y pronto el señor no solo había liquidado las deudas de su padre, sino que también había comenzado a acumular su propia fortuna. Sin embargo, a pesar de su nuevo estatus, Anomen permaneció fiel a los preceptos de su dios. Aunque a veces severo, su juicio era siempre justo, y quienes trabajaban para su familia sabían que su lealtad sería recompensada como correspondía.
 

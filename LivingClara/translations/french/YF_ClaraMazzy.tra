@@ -64,9 +64,9 @@
 
 //4B - Si mariée à Anomen - optionnel
 @54 /*Mazzy*/ = ~Et Anomen ? Vous êtes mariés maintenant et il semble tenir à toi. Vous avez sûrement eu une connexion physique aimante ?~
-@55 /*Clara*/ = ~Anomen est amoureux de sa noble épouse : Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn. Si j'étais Clara-la-Voleuse ou Clara-la-Paysanne, voudrait-il encore de moi ? Et Clara-la-Putain ?~
+@55 /*Clara*/ = ~Anomen est amoureux de sa noble épouse : Caroline Louisa Audrey Rosanna Alexandra Delryn. Si j'étais Clara-la-Voleuse ou Clara-la-Paysanne, voudrait-il encore de moi ? Et Clara-la-Putain ?~
 @56 /*Clara*/ = ~J'ai créé une femme qu'il pourrait aimer et quand ils sont ensemble, elle agit exactement comme il s'y attend.~
-@57 /*Mazzy*/ = ~Mais *toi*, tu ES Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn. Tu es la femme dont il est tombé amoureux.~
+@57 /*Mazzy*/ = ~Mais *toi*, tu ES Caroline Louisa Audrey Rosanna Alexandra Delryn. Tu es la femme dont il est tombé amoureux.~
 @58 /*Clara*/ = ~Hah, tu penses vraiment beaucoup de bien d'un homme qui te déteste. Regarde-moi dans les yeux et dis-moi, en toute honnêteté, que tu crois vraiment, dans ton cœur, qu'Anomen m'aimerait encore si je n'étais personne du tout.~
 @59 /*Mazzy*/ = ~Oh très bien, tu as complètement raison. Mais comment quelqu'un pourra-t-il vraiment t'aimer si tu ne lui permets jamais de voir qui tu es vraiment ?~
 

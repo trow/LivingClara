@@ -232,7 +232,7 @@
 
 //Volo di Saradush
 @138 /*CHARNAME*/ = ~Parlami di Clara.~
-@139 /*Volo*/ = ~Aah, sì, l'incantevole Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield Delryn. Rimasta orfana tragicamente sulla strada da Baldur's Gate, è risorta dalle ceneri del suo passato per riprendere il suo giusto posto. Sposata con uno dei grandi signori di Amn, nessuno può negare l'anima nobile di Lady Delryn o la compassione con cui tratta i meno fortunati.~
+@139 /*Volo*/ = ~Aah, sì, l'incantevole Lady Caroline Louisa Audrey Rosanna Alexandra Delryn. Rimasta orfana tragicamente sulla strada da Baldur's Gate, è risorta dalle ceneri del suo passato per riprendere il suo giusto posto. Sposata con uno dei grandi signori di Amn, nessuno può negare l'anima nobile di Lady Delryn o la compassione con cui tratta i meno fortunati.~
 @140 /*Volo*/ = ~Aah, sì, l'incantevole Lady Caroline Louisa Audrey Rosanna Alexandra Silvershield. Rimasta orfana tragicamente sulla strada da Baldur's Gate, è risorta dalle ceneri del suo passato per rendere il mondo un posto più luminoso. Bella e aggraziata, nessuno può negare l'anima nobile di Caroline o la compassione con cui tratta i meno fortunati.~
 @141 /*Clara*/ = ~Mio buon signore, mi lusingate. Non merito le vostre parole, ma sono lieta di sentirle. (Meglio assicurarmi che questo tizio sopravviva. Una ragazza non può rifiutare una così buona pubblicità.)~
 
