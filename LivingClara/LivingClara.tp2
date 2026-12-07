@@ -2,7 +2,7 @@ BACKUP ~%MOD_FOLDER%/backup~
 
 AUTHOR ~MephistoSatanDevil~
 
-VERSION ~Version 1.6.6~
+VERSION ~Version 1.6.7~
 
 README ~%MOD_FOLDER%/translations/%LANGUAGE%/readme.txt~ ~%MOD_FOLDER%/readme.md~
 
@@ -811,21 +811,21 @@ END ELSE BEGIN
   PRINT @157 /*Seducer mod not detected - Clara will not be a Seducer.*/
 END
 
-// ========== Living Clara NPC -qin06dz宗派兼容 ==========
-// 检查 qin06dz宗派 mod 是否已安装
-ACTION_IF MOD_IS_INSTALLED ~Setup-qin06dz.tp2~ 0 BEGIN
+// ========== Living Clara NPC -A7-Commoners宗派兼容 ==========
+// 检查A7-Commoners宗派 mod 是否已安装
+ACTION_IF MOD_IS_INSTALLED ~A7-Commoners.tp2~ 0 BEGIN
   PRINT @156
   // SOA阶段的Clara
   COPY_EXISTING ~YF_clara.cre~ ~override~
-    WRITE_SHORT 0x246 (IDS_OF_SYMBOL (~kit~ ~qin06dz~))
+    WRITE_SHORT 0x246 (IDS_OF_SYMBOL (~kit~ ~A7_COMMONER_T~))
   BUT_ONLY
   
   // TOB阶段的Clara
   COPY_EXISTING ~YF_cla25.cre~ ~override~
-    WRITE_SHORT 0x246 (IDS_OF_SYMBOL (~kit~ ~qin06dz~))
+    WRITE_SHORT 0x246 (IDS_OF_SYMBOL (~kit~ ~A7_COMMONER_T~))
   BUT_ONLY
 END ELSE BEGIN
-  PRINT @157 /*qin06dz mod not detected - Clara will not be a qin06dz.*/
+  PRINT @157 /*A7-Commoners mod not detected - Clara will not be a Commoner.*/
 END
 
 // ========== Living Clara NPC -Artisan's Kitpack Trickster 宗派兼容 ==========
