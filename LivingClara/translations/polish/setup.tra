@@ -242,7 +242,7 @@ Waga: 0~
 @140 = ~Dodawanie nowych przedmiotów i zaklęć.~
 @141 = ~Ustawianie dialogów i skryptów~
 @142 = ~Wpisy dziennika wersji ulepszonej (EE). Wymagane tytuły.~
-@143 = ~Dodawanie crossmodowych interakcji z Saradasem...~
+@143 = ~Sprawdzanie zawartości między modułami.~
 //Crossmod NPC stuff
 @144 = ~Wykryto mod 'Alora in BG2' – dodawanie crossmodowego Easter egga~
 @145 = ~Nie wykryto modu 'Alora in BG2'~

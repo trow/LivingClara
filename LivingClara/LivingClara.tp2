@@ -2,7 +2,7 @@ BACKUP ~LivingClara/backup~
 
 AUTHOR ~MephistoSatanDevil~
 
-VERSION ~Version 1.6.8~
+VERSION ~Version 1.6.9~
 
 README ~%MOD_FOLDER%/translations/%LANGUAGE%/readme.txt~ ~%MOD_FOLDER%/readme.md~
 
@@ -730,12 +730,9 @@ ADD_JOURNAL TITLE (@1005) @1006 @1007 @1008 @1009 @1010 @1011 @1012 USING ~%MOD_
 // ----- 复制主 Mod 的文件（法术、音乐等）-----
 // 打印信息，表明正在添加新物品、能力等。
 //Copied files for main mod - spells, music, etc. 
-PRINT @143 /*Adding new items, new nonsense, new strange abilities...*/
-
-
-
-
 //General Crossmod stuff:
+PRINT @143
+
 // ========== 其他随机内容 - 跨 Mod (Crossmod) 内容 ==========
 
 //Crossmod files for Clara only
