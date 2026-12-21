@@ -42,7 +42,7 @@
 @23 /*CHARNAME*/ = ~Chci tě lépe poznat. Je tady nějaké místo, kde bychom mohli být o samotě?~
 @24 /*Clara*/ = ~Mám se dobře, <CHARNAME>! Lord Sterk se nemůže rozhodnout, jestli mě chce zachránit, nebo se mnou spát, nebo obojí. Při troše štěstí by mě mohl vzít k sobě jako „služku“ a celé místo bude moje!~
 @25 /*Clara*/ = ~Samozřejmě, zatímco s tebou mluvím, nemůžu nic zařídit. Takže... sbohem! Můžeš přijít zase někdy jindy.~
-@26 /*Clara*/ = ~Líbí se ti ten přízvuk? Okopírovala jsem tvůj, ale dala jsem mu ušlechtilejší zvuk. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbrný štít z Beregostu, chudá osiřelá dcera sestřenice slavné rodiny Stříbrného štítu ze severu.~
+@26 /*Clara*/ = ~Líbí se ti ten přízvuk? Okopírovala jsem tvůj, ale dala jsem mu ušlechtilejší zvuk. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbroštít z Beregostu, chudá osiřelá dcera sestřenice slavné rodiny Stříbrného štítu ze severu.~
 @27 /*Clara*/ = ~Vjeli jsme do Athkatly v noci a Hexxat s Dragomirem na nás zaútočili. Naši zbabělí žoldnéři utekli, a ačkoli můj otec statečně bojoval se dvěma nejvěrnějšími sluhy a jedním domácím vojákem, neměli šanci. Upíři je nemilosrdně zabili i s mou matkou. Kdybys nezasáhl a nezachránil mě, zabili by i mě. Ještě jednou děkuji.~
 @28 /*Clara*/ = ~Přišel ses jen pozdravit, nebo něco chceš?~
 @29 /*CHARNAME*/ = ~Přišel jsem se jen pozdravit. Jak se máš?~
@@ -56,7 +56,7 @@
 @37 /*Clara*/ = ~Ne, děkuji. Ráda dýchám... a žiju... a hlavně ráda neumírám.~
 @38 /*CHARNAME*/ = ~Je něco, co bych mohl udělat, abych tě přesvědčil změnit názor?~
 @39 /*CHARNAME*/ = ~Ach, tak se asi někdy uvidíme.~
-@40 /*Clara*/ = ~Nejsem prostitutka, <CHARNAME>. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbrný štít z Beregostu. To, že mě potkaly těžkosti a ztratila jsem rodiče, neznamená, že se vzdám své důstojnosti.~
+@40 /*Clara*/ = ~Nejsem prostitutka, <CHARNAME>. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbroštít z Beregostu. To, že mě potkaly těžkosti a ztratila jsem rodiče, neznamená, že se vzdám své důstojnosti.~
 @41 /*Clara*/ = ~A teď, dobrý den. Čeká na mě lord, který mě touží zachránit z mého ubohého a ponižujícího života.~
 @42 /*Clara*/ = ~Samozřejmě. Moje cena je 1000 zlatých.~
 @43 /*CHARNAME*/ = ~Dobře.~
@@ -77,7 +77,7 @@
 @54 /*Clara*/ = ~Ahoj, <CHARNAME>, můžu ti pomoci? Potřebuješ něco?~
 @55 /*Clara*/ = ~Neboj se o mě. Jen se toulám a užívám si, že žiju. Vždycky je co dělat... co vidět... koho okrást. Můžeš se tu poflakovat, ale opravdu bych se měla vrátit k práci.~
 @56 /*Clara*/ = ~Připojit se k tobě? Chceš, abych opustila svůj pohodlný a výnosný život a šla s tebou hledat smrt? Prozkoumávat slizem a pastmi zamořené kobky plné nemrtvých, bojovat s mocnými monstry, když osudy světa visí na vlásku? Moje cena je 1000 zlatých.~
-@57 /*Clara*/ = ~Myslím, že hledáš špatnou osobu, <CHARNAME>. Hledáš Kláru, která byla prostitutkou, ale ta je mrtvá. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbrný štít z Beregostu, chudá osiřelá dcera sestřenice slavné rodiny Stříbrného štítu ze severu. Možná jsem ztratila rodiče kvůli upírům, ale neztratila jsem svou důstojnost.~
+@57 /*Clara*/ = ~Myslím, že hledáš špatnou osobu, <CHARNAME>. Hledáš Kláru, která byla prostitutkou, ale ta je mrtvá. Jsem Karolína Luisa Adéla Rozana Alexandra Stříbroštít z Beregostu, chudá osiřelá dcera sestřenice slavné rodiny Stříbrného štítu ze severu. Možná jsem ztratila rodiče kvůli upírům, ale neztratila jsem svou důstojnost.~
 @58 /*Clara*/ = ~Byla jsem zachráněna hrdinou <CHARNAME> a jsem za to tak vděčná, že vyprávím tento příběh každému, koho potkám. Ten hrdina by se nikdy nepokusil využít šlechtickou dámu v tísni. Nyní sbohem. Jako každá šlechtická dáma mám důležité záležitosti, které vyžadují mou pozornost.~
 @59 /*Clara*/ = ~Ano! Dobře, nech mě si sbalit věci.~
 

@@ -7,7 +7,7 @@
 
 //Tassa Talk
 @3 /*Clara*/ = ~A co ze starą przyjaciółką? Czy ja też potrzebuję złota?~
-@4 /*Tassa*/ = ~Klara! Czy powinnam mówić do ciebie lady Srebrna Tarcza? Dawno cię nie widziałam. Wygląda na to, że wiedzie ci się całkiem nieźle.~
+@4 /*Tassa*/ = ~Klara! Czy powinnam mówić do ciebie lady Srebrotarcza? Dawno cię nie widziałam. Wygląda na to, że wiedzie ci się całkiem nieźle.~
 @5 /*Clara*/ = ~Nie tak dobrze jak tobie, Tasso, ale lepiej niż większości.~
 @6 /*Tassa*/ = ~Cóż, dziękuję, choć wiesz, że w naszym fachu nie ma przyszłości. Kiedy nadchodzi zima, dziewczyna musi zgromadzić zapasy orzechów, by przetrwać.~
 
@@ -65,7 +65,7 @@
 //Lord Argrim in Council Building~
 @38 /*Clara*/ = ~To okropne, milordzie. To naprawdę szkoda, jak trudno znaleźć dobrych pracowników w dzisiejszych czasach.~
 @39 /*Argrim*/ = ~Tak, rzeczywiście. Przepraszam, pani, nie dosłyszałem pani nazwiska.~
-@40 /*Clara*/ = ~Jestem lady Karolina Ludwika Adelajda Rozanna Aleksandra Srebrna Tarcza z Beregostu. Dopiero przybyłam do tego pięknego miasta i miło mi panią poznać. Jeśli potrzebuje pan życzliwego ucha, chętnie wysłucham pańskich zmartwień... oczywiście w odpowiednim towarzystwie.~
+@40 /*Clara*/ = ~Jestem lady Karolina Ludwika Adelajda Rozanna Aleksandra Srebrotarcza z Beregostu. Dopiero przybyłam do tego pięknego miasta i miło mi panią poznać. Jeśli potrzebuje pan życzliwego ucha, chętnie wysłucham pańskich zmartwień... oczywiście w odpowiednim towarzystwie.~
 @41 /*Argrim*/ = ~Oczywiście, lady Srebrna Tarczo. To dla mnie zaszczyt.~
 
 //Amauna's Ghost~
@@ -231,7 +231,7 @@
 //Saradush Volo~
 @138 /*CHARNAME*/ = ~Opowiedz mi o Klarze.~
 @139 /*Volo*/ = ~Ach, tak, urocza lady Karolina Ludwika Adelajda Rozanna Aleksandra Delrin. Tragicznie osierocona na drodze z Wrót Baldura, powstała z popiołów swojej przeszłości, by odzyskać należne jej miejsce. Po ślubie z jednym z wielkich lordów Amnu nikt nie może zaprzeczyć szlachetnej duszy lady Delrin ani jej współczuciu dla mniej szczęśliwych.~
-@140 /*Volo*/ = ~Ach, tak, urocza lady Karolina Ludwika Adelajda Rozanna Aleksandra Srebrna Tarcza. Tragicznie osierocona na drodze z Wrót Baldura, powstała z popiołów swojej przeszłości, by uczynić świat jaśniejszym. Piękna i pełna wdzięku – nikt nie może zaprzeczyć szlachetnej duszy Karoliny ani jej współczuciu dla mniej szczęśliwych.~
+@140 /*Volo*/ = ~Ach, tak, urocza lady Karolina Ludwika Adelajda Rozanna Aleksandra Srebrotarcza. Tragicznie osierocona na drodze z Wrót Baldura, powstała z popiołów swojej przeszłości, by uczynić świat jaśniejszym. Piękna i pełna wdzięku – nikt nie może zaprzeczyć szlachetnej duszy Karoliny ani jej współczuciu dla mniej szczęśliwych.~
 @141 /*Clara*/ = ~Drogi panie, przesadza pan. Nie zasługuję na te słowa, ale miło je słyszeć. (Muszę dopilnować, żeby ten gość przeżył. Dziewczyna nie może odmówić tak dobrej reklamy.)~
 
 //Saradush Hectan~

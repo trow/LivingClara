@@ -16,7 +16,7 @@
 @15 /*HURT*/ = ~Chyba... krwawię.~ [YF_Cla08] //"I...... think I'm bleeding" - Arianneeee
 @16 /*AREA_FOREST*/ = ~Nie lubię lasu. Jest tam tyle robaków.~
 @17 /*AREA_CITY*/ = ~Mężczyźni do uwodzenia, ludzie do okradania. Dobrze wrócić w znajome środowisko.~
-@18 /*AREA_DUNGEON*/ = ~Karolina Ludwika Adelajda Rozanna Aleksandra Srebrna Tarcza jest zbyt dobra na to miejsce.~
+@18 /*AREA_DUNGEON*/ = ~Karolina Ludwika Adelajda Rozanna Aleksandra Srebrotarcza jest zbyt dobra na to miejsce.~
 @19 /*AREA_DAY*/ = ~Słońce jest przyjemne, ale wolę ciemność. Tam naprawdę błyszczę.~
 @20 /*AREA_NIGHT*/ = ~Czas patrzeć, pozostając niewidzialnym.~ [YF_Cla09] //"Time to see and not be seen" - PoEFFeisty5
 @21 /*SELECT_COMMON1*/ = ~Hę?~ [YF_Cla10] //"Yeah?" - PoEFFeistyf 
@@ -46,7 +46,7 @@
 @45 /*PICKED_POCKET*/ = ~Teraz to moje.~ [YF_Cla32] //"It's mine now" - PoEFFeisty
 @46 /*REACT_TO_DIE_GENERAL*/ = ~Wstań, do cholery.~ [YF_Cla33] //"Get up, damn you" - PoEFFeistyw  
 
-@47 /*Basic Clara Epilogue*/ = ~Po odejściu od drużyny <CHARNAME>, Karolina Ludwika Adelajda Rozanna Aleksandra Srebrna Tarcza z Beregostu powróciła do Athkatli. Jako najbardziej pożądana spośród nowych szlacheckich panien w mieście, oczarowała wszystkich swoim wdziękiem i elegancją. Wielu bogatych zalotników starało się o jej rękę, ale zaszczyt ten przypadł najstarszemu synowi lorda Kettlaara Agryma, który był młody, przystojny i zarządzał kilkoma kopalniami złota swojego ojca.
+@47 /*Basic Clara Epilogue*/ = ~Po odejściu od drużyny <CHARNAME>, Karolina Ludwika Adelajda Rozanna Aleksandra Srebrotarcza z Beregostu powróciła do Athkatli. Jako najbardziej pożądana spośród nowych szlacheckich panien w mieście, oczarowała wszystkich swoim wdziękiem i elegancją. Wielu bogatych zalotników starało się o jej rękę, ale zaszczyt ten przypadł najstarszemu synowi lorda Kettlaara Agryma, który był młody, przystojny i zarządzał kilkoma kopalniami złota swojego ojca.
 
 Niestety, ich małżeńskie szczęście nie trwało długo. Gdy dalsza rodzina Karoliny w Beregoście dowiedziała się, że przeżyła atak, w którym zginęli jej rodzice, bardzo się uradowała. Zaprosili ją do siebie, a cała rodzina Agrymów nalegała, aby udać się na północ z nią, obładowani darami, ubraniami, monetami i biżuterią. Ich karawana, mimo silnej ochrony, była zbyt kuszącym łupem i w trakcie podróży napadli na nią bandyci. Wszyscy członkowie rodziny zostali znalezieni martwi, z wyjątkiem Karoliny, którą prawdopodobnie wzięto do niewoli.
 

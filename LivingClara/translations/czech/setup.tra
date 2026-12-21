@@ -16,7 +16,7 @@
 @15 /*HURT*/ = ~Myslím, že... krvácím.~ [YF_Cla08] //"I...... think I'm bleeding" - Arianneeee
 @16 /*AREA_FOREST*/ = ~Nemám ráda les. Je tam tolik brouků.~
 @17 /*AREA_CITY*/ = ~Muži k svádění, lidé k okrádání. Je dobré vrátit se do známého prostředí.~
-@18 /*AREA_DUNGEON*/ = ~Karolína Luisa Adéla Rozana Alexandra Stříbrný štít je na toto místo příliš dobrá.~
+@18 /*AREA_DUNGEON*/ = ~Karolína Luisa Adéla Rozana Alexandra Stříbroštít je na toto místo příliš dobrá.~
 @19 /*AREA_DAY*/ = ~Slunce je příjemné, ale dávám přednost temnotě. Tam opravdu zářím.~
 @20 /*AREA_NIGHT*/ = ~Čas pozorovat, ale zůstat neviditelný.~ [YF_Cla09] //"Time to see and not be seen" - PoEFFeisty5
 @21 /*SELECT_COMMON1*/ = ~Hm?~ [YF_Cla10] //"Yeah?" - PoEFFeistyf 
@@ -46,7 +46,7 @@
 @45 /*PICKED_POCKET*/ = ~Teď je to moje.~ [YF_Cla32] //"It's mine now" - PoEFFeisty
 @46 /*REACT_TO_DIE_GENERAL*/ = ~Vstaň, sakra.~ [YF_Cla33] //"Get up, damn you" - PoEFFeistyw  
 
-@47 /*Basic Clara Epilogue*/ = ~Po odchodu od družiny <CHARNAME> se Karolína Luisa Adéla Rozana Alexandra Stříbrný štít z Beregostu vrátila do Athkatly. Jako nejžádanější z nových šlechtických dcer ve městě okouzlila všechny svým půvabem a elegancí. Mnozí bohatí nápadníci se ucházeli o její ruku, ale tato čest připadla nejstaršímu synovi lorda Kettlaara Agryma, který byl mladý, hezký a spravoval několik zlatých dolů svého otce.
+@47 /*Basic Clara Epilogue*/ = ~Po odchodu od družiny <CHARNAME> se Karolína Luisa Adéla Rozana Alexandra Stříbroštít z Beregostu vrátila do Athkatly. Jako nejžádanější z nových šlechtických dcer ve městě okouzlila všechny svým půvabem a elegancí. Mnozí bohatí nápadníci se ucházeli o její ruku, ale tato čest připadla nejstaršímu synovi lorda Kettlaara Agryma, který byl mladý, hezký a spravoval několik zlatých dolů svého otce.
 
 Bohužel jejich manželské štěstí netrvalo dlouho. Když se vzdálená rodina Karolíny v Beregostu dozvěděla, že přežila útok, při kterém zahynuli její rodiče, velmi se zaradovala. Pozvali ji k sobě a celá rodina Agrymů trvala na tom, aby s ní cestovali na sever s dary, oblečením, mincemi a šperky. Jejich karavana, i přes silnou ochranu, byla příliš lákavou kořistí a během cesty na ně zaútočili bandité. Všichni členové rodiny byli nalezeni mrtví, kromě Karolíny, která byla pravděpodobně zajata.
 

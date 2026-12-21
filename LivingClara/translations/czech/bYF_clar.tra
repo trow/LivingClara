@@ -169,7 +169,7 @@
 @148 /*Korgan*/ = ~No, to už se nedozvíme, holko, protože jsem mu prosekán sekeru skrz helmu až po rukojeť.~
 @149 /*Korgan*/ = ~Škoda dobré helmy.~
 @150 /*Korgan*/ = ~Co potřebuješ, holka, je pořádná rvačka. Ne to, co děláme s opilými sedláky a námořníky. Potřebuješ, aby ti krvácely klouby a aby ses stejnou měrou rozdávala.~
-@151 /*Clara*/ = ~Takže mám prostě vejít do hospody a začít rvačku? Já jsem Karolina Ludovika Audra Rozána Alexandra Stříbrný štít z Beregostu! Mám pověst, víš?~
+@151 /*Clara*/ = ~Takže mám prostě vejít do hospody a začít rvačku? Já jsem Karolina Ludovika Audra Rozána Alexandra Stříbroštít z Beregostu! Mám pověst, víš?~
 @152 /*Korgan*/ = ~Takže potřebuješ hospodu, kde tě nikdo nezná...~
 @153 /*Korgan*/ = ~Potřebuješ trpasličí hospodu! Se silným trpasličím pivem a silnými trpasličími ženami! Jedna z nich si s tebou ráda zapaří.~
 @154 /*Clara*/ = ~Teď si vymýšlíš. Tady žádné trpasličí hospody nejsou.~
@@ -282,7 +282,7 @@
 @248 /*Clara*/ = ~Ale máš pravdu, nejsem lovkyně. Jsem lhářka, a docela dobrá. Proto vidím, že i ty lžeš.~
 @249 /*Clara*/ = ~Kdo doopravdy jsi? Co tady děláš?~
 @250 /*Yoshimo*/ = ~Jsi bystrá, mladá dámo. Ale nelhal jsem ti. Jsem Yoshimo a příběhy, které jsem vyprávěl, jsou pravdivé, možná trochu přibarvené pro efekt.~
-@251 /*Yoshimo*/ = ~Každá duše má svá tajemství. V mé minulosti jsou věci, o kterých nemluvím, a jsem si jist, že to chápeš. Že ne, lady Stříbrný štíte?~
+@251 /*Yoshimo*/ = ~Každá duše má svá tajemství. V mé minulosti jsou věci, o kterých nemluvím, a jsem si jist, že to chápeš. Že ne, lady Stříbroštíte?~
 @252 /*Yoshimo*/ = ~Můžeš mi alespoň věřit, že nechci ublížit tobě ani <CHARNAME>? Slibuji, to je také pravda.~
 @253 /*Clara*/ = ~Věřím, že nechceš. Já taky nechtěla mnoho věcí, a přesto se staly. Některé jsem dokonce způsobila sama.~
 @254 /*Clara*/ = ~Neřeknu to <CHARNAME>, alespoň zatím, ale budu bedlivě sledovat tvé činy.~
@@ -314,7 +314,7 @@
 
 //1st Nalia Banter
 @276 /*Nalia*/ = ~Takže... Kláro. Jsi opravdu šlechtična? Jen... nechováš se jako většina šlechty, kterou znám... a... je mnoho rodů Stříbrných štítů, jsem si jistá, že někteří mají dcery, ale...~
-@277 /*Clara*/ = ~Pochybuješ o mém původu? Já jsem lady Karolina Ludovika Audra Rozána Alexandra Stříbrný štít a moje krev je stejně modrá jako ta, která proudí v tvých žilách. A ty jsi ta, která se tajně vkrádá z hradu, aby se stýkala s chudinou.~
+@277 /*Clara*/ = ~Pochybuješ o mém původu? Já jsem lady Karolina Ludovika Audra Rozána Alexandra Stříbroštít a moje krev je stejně modrá jako ta, která proudí v tvých žilách. A ty jsi ta, která se tajně vkrádá z hradu, aby se stýkala s chudinou.~
 @278 /*Clara*/ = ~Možná bych se já měla ptát na tvůj původ?~
 @279 /*Nalia*/ = ~Promiň. Máš pravdu. Neměla bych soudit. Zněla jsem jako moje teta; pořád žvaní o tom, co je správné pro dámu mého postavení... Už toho mám dost.~
 @280 /*Clara*/ = ~Dokonale ti rozumím. Když jsem řekla otci, že chci být herečkou, myslela jsem, že omdlí. Samotná myšlenka, že jeho milovaná dcera bude pracovat po boku prostých lidí, byla pro něj nepředstavitelná.~

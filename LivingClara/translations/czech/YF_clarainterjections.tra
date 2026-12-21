@@ -7,7 +7,7 @@
 
 //Tassa Talk
 @3 /*Clara*/ = ~A co stará přítelkyně? Potřebuji taky zlato?~
-@4 /*Tassa*/ = ~Kláro! Nebo ti mám říkat lady Stříbrný štít? Dlouho jsem tě neviděla. Vypadá to, že se ti daří docela dobře.~
+@4 /*Tassa*/ = ~Kláro! Nebo ti mám říkat lady Stříbroštít? Dlouho jsem tě neviděla. Vypadá to, že se ti daří docela dobře.~
 @5 /*Clara*/ = ~Ne tak dobře jako tobě, Tasso, ale líp než většině.~
 @6 /*Tassa*/ = ~Děkuji, i když víš, že v naší práci není budoucnost. Když přijde zima, holka musí nasbírat zásoby oříšků, aby přežila.~
 
@@ -65,8 +65,8 @@
 //Lord Argrim in Council Building~
 @38 /*Clara*/ = ~To je hrozné, milorde. Je opravdu škoda, jak těžké je v dnešní době sehnat dobré pomocníky.~
 @39 /*Argrim*/ = ~Ano, opravdu. Promiňte, paní, neslyšel jsem vaše jméno.~
-@40 /*Clara*/ = ~Jsem lady Karolína Luisa Adéla Rozana Alexandra Stříbrný štít z Beregostu. Právě jsem dorazila do tohoto krásného města a jsem ráda, že vás poznávám. Pokud potřebujete soucitné ucho, ráda si vyslechnu vaše starosti... samozřejmě s vhodným doprovodem.~
-@41 /*Argrim*/ = ~Ovšem, lady Stříbrný štíta. To je pro mě pocta.~
+@40 /*Clara*/ = ~Jsem lady Karolína Luisa Adéla Rozana Alexandra Stříbroštít z Beregostu. Právě jsem dorazila do tohoto krásného města a jsem ráda, že vás poznávám. Pokud potřebujete soucitné ucho, ráda si vyslechnu vaše starosti... samozřejmě s vhodným doprovodem.~
+@41 /*Argrim*/ = ~Ovšem, lady Stříbroštíta. To je pro mě pocta.~
 
 //Amauna's Ghost~
 @42 /*Clara*/ = ~Pro mě to zní dobře. Můžu se o to postarat, <CHARNAME>? Opravdu, opravdu nechci skončit jako tahle dívka.~
@@ -231,7 +231,7 @@
 //Saradush Volo~
 @138 /*CHARNAME*/ = ~Pověz mi o Kláře.~
 @139 /*Volo*/ = ~Ach, ano, půvabná lady Karolína Luisa Adéla Rozana Alexandra Delrinová. Tragicky osiřela na cestě z Brány Baldura, povstala z popela své minulosti, aby znovu získala své právoplatné místo. Poté, co se provdala za jednoho z velkých lordů Amnu, nikdo nemůže popřít ušlechtilou duši lady Delrinové ani její soucit s méně šťastnými.~
-@140 /*Volo*/ = ~Ach, ano, půvabná lady Karolína Luisa Adéla Rozana Alexandra Stříbrný štít. Tragicky osiřela na cestě z Brány Baldura, povstala z popela své minulosti, aby učinila svět jasnějším. Krásná a plná půvabu – nikdo nemůže popřít ušlechtilou duši Karolíny ani její soucit s méně šťastnými.~
+@140 /*Volo*/ = ~Ach, ano, půvabná lady Karolína Luisa Adéla Rozana Alexandra Stříbroštít. Tragicky osiřela na cestě z Brány Baldura, povstala z popela své minulosti, aby učinila svět jasnějším. Krásná a plná půvabu – nikdo nemůže popřít ušlechtilou duši Karolíny ani její soucit s méně šťastnými.~
 @141 /*Clara*/ = ~Dobrý pane, přeháníte. Nezasloužím si ta slova, ale ráda je slyším. (Musím zajistit, aby ten chlápek přežil. Holka si nenechá ujít tak dobrou reklamu.)~
 
 //Saradush Hectan~
