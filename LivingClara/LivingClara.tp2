@@ -2,7 +2,7 @@ BACKUP ~LivingClara/backup~
 
 AUTHOR ~Mephisto Satan Devil~
 
-VERSION ~Version 1.7.1~
+VERSION ~Version 1.7.2~
 
 README ~%MOD_FOLDER%/translations/%LANGUAGE%/readme.txt~ ~%MOD_FOLDER%/readme.md~
 
@@ -53,6 +53,7 @@ LANGUAGE ~Italiano (Italian)~ ~Italian~
 		 
 BEGIN @1 /*~Living Clara~*/        //Any text written after Begin will appear as XXX in the Weidu install: Install XXX?
 DESIGNATED 0 LABEL ~LivingClara-main~
+	REQUIRE_PREDICATE GAME_IS ~bg2ee eet~ @162
 	FORBID_COMPONENT ~AllThingsMazzy.tp2~ ~0~ @52
 	FORBID_COMPONENT ~setup-AllThingsMazzy.tp2~ ~0~ @52
 	FORBID_COMPONENT ~EET_end.tp2~ ~0~ @53
@@ -95,7 +96,9 @@ END
 COPY_EXISTING ~Wilson13.cre~ ~override~ // Wilson version summoned by Fate Spirit in new ToB game (this version will NOT be summoned in EET if Wilson was with the party in SoA)
   WRITE_EVALUATED_ASCII DIALOG          ~WILSON25~ #8
   WRITE_EVALUATED_ASCII SCRIPT_OVERRIDE ~WILSON25~ #8
-  ADD_CRE_ITEM ~L#wilroc~ #1 #0 #0 ~identified~ ~qitem~ // missed quest reward from SoA
+  PATCH_IF INDEX_BUFFER (CASE_INSENSITIVE ~L#wilroc~) < 0 BEGIN //another mod may have added it already
+    ADD_CRE_ITEM ~L#wilroc~ #1 #0 #0 ~identified~ ~qitem~
+  END // missed quest reward from SoA
   
 // 复制 Clara 罗曼史的 bgm音乐到 music 目录，并添加至music list中。
 MKDIR ~music/YF_Gymn~
@@ -514,13 +517,11 @@ SAY UNIDENTIFIED_DESC @106 /*This ability allows Clara to create a Fireball trap
   WRITE_EVALUATED_ASCII DIALOG          ~YF_LITCL~ #8
   WRITE_EVALUATED_ASCII DEATHVAR        ~YF_LITCL~ #32
   WRITE_EVALUATED_ASCII SCRIPT_OVERRIDE ~~       #8 
-	WRITE_ASCII DEATHVAR "YF_LITCL" #32
-	WRITE_ASCII DIALOG "YF_LITCL" #8
   
 COPY ~%MOD_FOLDER%/characters/YF_Hdead.cre~ ~override~
-	WRITE_ASCII SCRIPT_DEFAULT "YF_HDEAD.BCS" #8
+	WRITE_ASCII SCRIPT_DEFAULT "YF_HDEAD" #8
 	WRITE_ASCII DEATHVAR "YF_HDEAD" #32
-	WRITE_EVALUATED_ASCII DIALOG "YF_HDEAD.DLG"  #8
+	WRITE_EVALUATED_ASCII DIALOG "YF_HDEAD" #8
 
 
 // ========== 模块 2: Living Clara NPC - Clara 核心脚本与对话安装 ==========
@@ -637,6 +638,8 @@ EXTEND_BOTTOM ~OHHFAK.bcs~ ~%MOD_FOLDER%/scripts/YF_OHHFAKClara.baf~ EVALUATE_BU
 //标记假赫克塞特被赫克塞特杀後的死亡状态
 COPY_EXISTING ~OHHCUT12.BCS~ ~override~
     DECOMPILE_AND_PATCH BEGIN
+    COUNT_REGEXP_INSTANCES ~ActionOverride("hexxat",Kill("OHHFAK"))~ hits
+    PATCH_IF hits != 1 BEGIN PATCH_PRINT ~Note: OHHCUT12.BCS: fake Hexxat death found %hits% time(s), expected 1. Another mod may have changed it.~ END
     REPLACE_TEXTUALLY ~ActionOverride("hexxat",Kill("OHHFAK"))~ ~ActionOverride("hexxat",Kill("OHHFAK"))
     SetGlobal("SPRITE_IS_DEADOHHFAK","GLOBAL",1)~
   END
@@ -645,6 +648,8 @@ COPY_EXISTING ~OHHCUT12.BCS~ ~override~
 //让赫克塞特死亡后或者克拉拉在队伍时，假赫克塞特也能自我销毁
 COPY_EXISTING ~AR0406.BCS~ ~override~
     DECOMPILE_AND_PATCH BEGIN
+    COUNT_REGEXP_INSTANCES ~ActionOverride("ohhfak",DestroySelf())~ hits
+    PATCH_IF hits != 1 BEGIN PATCH_PRINT ~Note: AR0406.BCS: fake Hexxat removal found %hits% time(s), expected 1. Another mod may have changed it.~ END
     REPLACE_TEXTUALLY ~IF[%WNL%%TAB% ]*HasDLC("hexxat")[%WNL%%TAB% ]*InMyArea("hexxat")[%WNL%%TAB% ]*InMyArea("ohhfak")[%WNL%%TAB% ]*THEN[%WNL%%TAB% ]*RESPONSE #100[%WNL%%TAB% ]*ActionOverride("ohhfak",DestroySelf())[%WNL%%TAB% ]*END~ ~IF
     HasDLC("hexxat")
     InMyArea("ohhfak")
@@ -663,6 +668,8 @@ COPY_EXISTING ~AR0406.BCS~ ~override~
 //让克拉拉能够观礼阿诺门骑士评定
 COPY_EXISTING ~CUT11A.bcs~ ~override~
   DECOMPILE_AND_PATCH BEGIN
+    COUNT_REGEXP_INSTANCES ~Face(NNW)~ hits
+    PATCH_IF hits != 1 BEGIN PATCH_PRINT ~Note: CUT11A.bcs: Face(NNW) found %hits% time(s), expected 1. Another mod may have changed it.~ END
     REPLACE_TEXTUALLY ~Face(NNW)~ ~Face(NNW)
     END
 
@@ -682,7 +689,9 @@ COPY_EXISTING ~CUT11A.bcs~ ~override~
 
 COPY_EXISTING ~CUT11B.bcs~ ~override~
   DECOMPILE_AND_PATCH BEGIN
-      REPLACE_TEXTUALLY ~1104~ ~1104])
+      COUNT_REGEXP_INSTANCES ~1104~ hits
+    PATCH_IF hits != 1 BEGIN PATCH_PRINT ~Note: CUT11B.bcs: coordinate 1104 found %hits% time(s), expected 1. Another mod may have changed it.~ END
+    REPLACE_TEXTUALLY ~1104~ ~1104])
         FaceObject("hprelate")
 		END
 
@@ -771,10 +780,9 @@ ACTION_IF FILE_EXISTS_IN_GAME ~bdclara.cre~ THEN BEGIN
 	OUTER_SPRINT bdclara_existing_dialogue ""
 
 	COPY_EXISTING ~bdclara.cre~ ~override~
-	    READ_ASCII 0x2cc dialogue_name
-		READ_BYTE 0x2cc first_char
+	    READ_ASCII 0x2cc dialogue_name (8) NULL
 		
-		PATCH_IF (first_char != 0) BEGIN
+		PATCH_IF NOT (("%dialogue_name%" STR_EQ "") OR ("%dialogue_name%" STR_EQ "None")) BEGIN
 			SET bdclara_has_existing_dialogue = 1
 			SPRINT bdclara_existing_dialogue "%dialogue_name%"
 		END
@@ -1103,11 +1111,7 @@ COPY_EXISTING ~baldur.bcs~ ~override~
   DECOMPILE_BCS_TO_BAF   //This code changes the game file to something Weidu can edit
           // 在文本中查找并替换特定内容。
         // 这里查找条件 `!Exists("c6harp")` (Malchor Harpell 不存在)，
-    REPLACE_TEXTUALLY //This code says to replace every instance of the first ~~ with what's inside the second ~~
-	~!Exists("c6harp")~
-	        // 并将其替换为 `!Exists("c6harp") !Dead("c6harp")` (Malchor Harpell 不存在 *或者* 已经死亡)。
-        // 这样可以防止在 Malchor 被杀死后，相关脚本逻辑错误地认为他又“存在”了。
-            ~!Exists("c6harp") !Dead("c6harp")~
+    REPLACE_TEXTUALLY ~!Exists("c6harp")\([ %TAB%%WNL%]*!Dead("c6harp")\)?~ ~!Exists("c6harp") !Dead("c6harp")~ //safe if another mod already added the check
 			    // 将修改后的 BAF 文本文件重新编译成 BCS 二进制脚本文件。
   COMPILE_BAF_TO_BCS //This code then recompiles the file into a game file
       // 仅在文件实际被修改时才覆盖原文件，避免不必要的操作。
@@ -1163,3 +1167,4 @@ ACTION_FOR_EACH cre IN YF_Clara YF_Cla25 bdclara ohhfak8 ohhfak9 ohhfak10 ohhfak
 			WRITE_ASCII 0x3c ~YF_ClarL~ #8
 		BUT_ONLY
 	END
+END
