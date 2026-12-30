@@ -270,10 +270,7 @@ Peso: 0~
 @156 = ~Kit da ladro specifico rilevato - conversione di Clara in un ladro speciale.~
 @157 = ~Kit da ladro specifico non rilevato - il kit di Clara rimarrà Danzatore d'Ombre.~
 @158 = ~Ritratto opzionale in stile BG2 per Clara~
-@159 = ~Cambiare il ritratto di Clara?
+@160 = ~Cambiare solo il ritratto di Clara dopo il salvataggio~
+@161 = ~Cambiare tutti i ritratti di Clara~
 
-1.Cambiare solo il ritratto di Clara dopo il salvataggio
-
-2.Cambiare tutti i ritratti di Clara
-
-Scegli 1 o 2~
+@162 = ~Questa mod funziona solo con BG2:EE / EET.~

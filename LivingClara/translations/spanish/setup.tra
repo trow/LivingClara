@@ -258,12 +258,7 @@ Peso: 0~
 @156 = ~Kit de ladrón específico detectado - convirtiendo a Clara en una ladrona especial.~
 @157 = ~Kit de ladrón específico no detectado - el kit de Clara seguirá siendo Danzante de las Sombras.~
 @158 = ~Retrato opcional para Clara al estilo de BG2~
-@159 = ~¿Cambiar el retrato de Clara?
+@160 = ~Cambiar solo el retrato de Clara después del rescate (Hexxat falsa permanece sin cambios)~
+@161 = ~Cambiar todos los retratos de Clara (Hexxat falsa también cambia)~
 
-1. Cambiar solo el retrato de Clara después del rescate
-(Hexxat falsa permanece sin cambios)
-
-2. Cambiar todos los retratos de Clara
-(Hexxat falsa también cambia)
-
-Por favor, elige 1 o 2~
+@162 = ~Este mod solo funciona con BG2:EE / EET.~

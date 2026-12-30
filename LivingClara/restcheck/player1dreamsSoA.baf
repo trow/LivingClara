@@ -15,6 +15,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("YF_restcheck","GLOBAL",0)
+	SetGlobal("YF_restcheckfix","GLOBAL",0) //stop the old back-up timer clearing a later lock
 END
 
 //Restcheck back-up fix timer.
@@ -40,7 +41,7 @@ END
 IF //First Imoen Dream
 	GlobalTimerExpired("ImoenDream1","GLOBAL")
 	Global("HadImoenDream1","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	Global("YF_restcheck","GLOBAL",0)
 THEN
 	RESPONSE #100
@@ -60,7 +61,7 @@ END
 IF //First Jon Dream
 	GlobalTimerExpired("JonDream1","GLOBAL")
 	Global("HadJonDream1","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	Global("YF_restcheck","GLOBAL",0)
 THEN
 	RESPONSE #100
@@ -80,7 +81,7 @@ END
 IF //Second Jon Dream
 	GlobalTimerExpired("JonDream2","GLOBAL")
 	Global("HadJonDream2","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	Global("YF_restcheck","GLOBAL",0)
 THEN
 	RESPONSE #100
@@ -141,7 +142,7 @@ IF //First Imoen Romance Mod Dream
 	!Global("ImoenRomanceActive","GLOBAL",4)
 	GlobalTimerExpired("ImoenDreamRomance1","GLOBAL")
 	Global("HadImoenDreamRomance1","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	!AreaCheck("AR0334")
 	Global("YF_restcheck","GLOBAL",0)
 THEN
@@ -163,7 +164,7 @@ IF //Second Imoen Romance Mod Dream
 	!Global("ImoenRomanceActive","GLOBAL",4)
 	GlobalTimerExpired("ImoenDreamRomance2","GLOBAL")
 	Global("HadImoenDreamRomance2","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	!AreaCheck("AR0334")
 	Global("YF_restcheck","GLOBAL",0)
 THEN
@@ -185,7 +186,7 @@ IF //Third Imoen Romance Mod Dream
 	!Global("ImoenRomanceActive","GLOBAL",4)
 	GlobalTimerExpired("ImoenDreamRomance3","GLOBAL")
 	Global("HadImoenDreamRomance3","GLOBAL",0)
-	GlobalLT("Chapter","GLOBAL",4)
+	GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
 	!AreaCheck("AR0334")
 	Global("YF_restcheck","GLOBAL",0)
 THEN

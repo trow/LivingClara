@@ -26,8 +26,8 @@ END
 IF	//2nd Nalia Romance Mod SoA Rest. EXTEND_BOTTOM ~nalia.bcs~
 	InParty(Myself)
 	OR(2)
-		GlobalLT("Chapter","GLOBAL",4)
-		GlobalGT("Chapter","GLOBAL",5)
+		GlobalLT("Chapter","GLOBAL",%bg2_chapter_4%)
+		GlobalGT("Chapter","GLOBAL",%bg2_chapter_5%)
 	!AreaCheck("AR1304")
 	!AreaCheck("AR1305")
 	!AreaCheck("AR1306")

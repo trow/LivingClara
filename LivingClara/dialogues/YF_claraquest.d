@@ -454,7 +454,7 @@ DO ~TakePartyItem("BOOK71") DestroyItem("BOOK71") SetGlobal("YF_RBook71","GLOBAL
 DO ~TakePartyItem("BOOK72") DestroyItem("BOOK72") SetGlobal("YF_RBook72","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("BOOK73") !Global("YF_RBook73","GLOBAL",1)~ THEN @210  /*These are the ramblings of a madman... The poets will love this.*/
-DO ~TakePartyItem("BOOK73") DestroyItem("BOOK73") SetGlobal("YF_RBook66","GLOBAL",1) AddexperienceParty(1000)~
+DO ~TakePartyItem("BOOK73") DestroyItem("BOOK73") SetGlobal("YF_RBook73","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("BOOK74") !Global("YF_RBook74","GLOBAL",1)~ THEN @211  /*I really have to wonder where you found this one, <CHARNAME>. It's creepy.*/
 DO ~TakePartyItem("BOOK74") DestroyItem("BOOK74") SetGlobal("YF_RBook74","GLOBAL",1) AddexperienceParty(1000)~
@@ -585,7 +585,7 @@ DO ~TakePartyItem("MISC6U") DestroyItem("MISC6U") SetGlobal("YF_RMISC6U","GLOBAL
 DO ~TakePartyItem("MISC78") DestroyItem("MISC78") SetGlobal("YF_RMISC78","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("MISC7G") !Global("YF_RMISC7G","GLOBAL",1)~ THEN @255  /*If you truly wish to give this up, then I accept. But I think this Jaheira meant her words for you alone.*/
-DO ~TakePartyItem("MISC7G") DestroyItem("MISC6U") SetGlobal("YF_RMISC7G","GLOBAL",1) AddexperienceParty(1000)~
+DO ~TakePartyItem("MISC7G") DestroyItem("MISC7G") SetGlobal("YF_RMISC7G","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("MISC7H") Global("YF_RMISC7H","GLOBAL",1)~ THEN @256  /*Oh, fantastic, you've brought me the Umar Witch Project Journal again... I can't keep this one on the shelves.*/
 DO ~TakePartyItem("MISC7H") DestroyItem("MISC7H") AddexperienceParty(200)~
@@ -810,10 +810,10 @@ DO ~TakePartyItem("SCRLHP") DestroyItem("SCRLHP") SetGlobal("YF_RSCRLHP","GLOBAL
 == MURDGIRL IF ~PartyHasItem("SCRLICK") !Global("YF_RSCRLICK","GLOBAL",1)~ THEN @335 /*This script is almost painful to look at, <CHARNAME>; where did you get this?*/
 DO ~TakePartyItem("SCRLICK") DestroyItem("SCRLICK") SetGlobal("YF_RSCRLICK","GLOBAL",1) AddexperienceParty(1000)~
 
-== MURDGIRL IF ~PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ ","GLOBAL",1)~ THEN @336 /*A Note from Mazzy Fentan... I'll add it to the catalog.*/
-== MAZZYJ IF ~IfValidForPartyDialog("Mazzy") PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ ","GLOBAL",1)~ THEN @337 /*I can't believe you kept that, <CHARNAME>.*/
-== MURDGIRL IF ~PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ ","GLOBAL",1)~ THEN @338 /*Short but to the point. I appreciate that.*/
-DO ~TakePartyItem("SCRLMZ") DestroyItem("SCRLMZ") SetGlobal("YF_RSCRLMZ ","GLOBAL",1) AddexperienceParty(1000)~
+== MURDGIRL IF ~PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ","GLOBAL",1)~ THEN @336 /*A Note from Mazzy Fentan... I'll add it to the catalog.*/
+== MAZZYJ IF ~IfValidForPartyDialog("Mazzy") PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ","GLOBAL",1)~ THEN @337 /*I can't believe you kept that, <CHARNAME>.*/
+== MURDGIRL IF ~PartyHasItem("SCRLMZ") !Global("YF_RSCRLMZ","GLOBAL",1)~ THEN @338 /*Short but to the point. I appreciate that.*/
+DO ~TakePartyItem("SCRLMZ") DestroyItem("SCRLMZ") SetGlobal("YF_RSCRLMZ","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("SCRLA9") Global("YF_RSCRLA9","GLOBAL",1)~ THEN @341 /*Another strange note? Several scholars have been fighting over the last one, so this should help a lot.*/
 DO ~TakePartyItem("SCRLA9") DestroyItem("SCRLA9") AddexperienceParty(200)~
@@ -894,7 +894,7 @@ DO ~TakePartyItem("YRXLET") DestroyItem("YRXLET") SetGlobal("YF_RYRXLET","GLOBAL
 DO ~TakePartyItem("RE_ANNEN") DestroyItem("RE_ANNEN") SetGlobal("YF_RRE_ANNEN","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("O#LLNOT1") !Global("YF_RO#LLNOT1","GLOBAL",1)~ THEN @370 /*What language is this? I cannot read it. But perhaps some scholar will.*/
-DO ~TakePartyItem("O#LLNOT1") DestroyItem("O#LLNOT1") SetGlobal("YF_RO#LLNOT1 ","GLOBAL",1) AddexperienceParty(1000)~
+DO ~TakePartyItem("O#LLNOT1") DestroyItem("O#LLNOT1") SetGlobal("YF_RO#LLNOT1","GLOBAL",1) AddexperienceParty(1000)~
 
 == MURDGIRL IF ~PartyHasItem("O#BRYNND") !Global("YF_RO#BRYNND","GLOBAL",1)~ THEN @466 /*What a sad diary. With both his wife and the Cowled Wizards trying to kill him, this poor fellow had no chance.*/
 = @467 /*And a deed as well... Are you sure that I can have this? If everything works out, you'll be invited to our housewarming for sure!*/

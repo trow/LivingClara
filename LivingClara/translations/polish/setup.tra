@@ -266,9 +266,7 @@ Waga: 0~
 @156 = ~Wykryto specyficzny zestaw złodziejski – zmiana Klary w specjalnego złodzieja.~
 @157 = ~Nie wykryto specyficznego zestawu złodziejskiego – zestaw Klary pozostanie Tancerzem Cieni.~
 @158 = ~Opcjonalny alternatywny portret Klary w stylu BG2~
-@159 = ~Zmienić portret Klary?
+@160 = ~Zmień tylko portret Klary po uratowaniu (fałszywy Hexxat pozostaje bez zmian)~
+@161 = ~Zmień wszystkie portrety Klary (fałszywy Hexxat również zostaje zmieniony)~
 
- 1. Zmień tylko portret Klary po uratowaniu (fałszywy Hexxat pozostaje bez zmian)
- 2. Zmień wszystkie portrety Klary (fałszywy Hexxat również zostaje zmieniony)
-
- Proszę wybrać 1 lub 2~
+@162 = ~Ten mod działa tylko z BG2:EE / EET.~

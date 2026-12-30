@@ -15,6 +15,7 @@ IF
 THEN
 	RESPONSE #100
 	SetGlobal("YF_restcheck","GLOBAL",0)
+	SetGlobal("YF_restcheckfix","GLOBAL",0) //stop the old back-up timer clearing a later lock
 END
 
 //Restcheck back-up fix timer.

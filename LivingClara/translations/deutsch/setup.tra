@@ -287,10 +287,7 @@ Gewicht: 0~
 @156 = ~Spezifischer Dieb-Kit erkannt - Clara in einen speziellen Dieb umwandeln.~
 @157 = ~Spezifischer Dieb-Kit nicht erkannt - Claras Kit bleibt Schattentänzer.~
 @158 = ~Optionaler BG2-Stil-Porträt für Clara~
-@159 = ~Claras Porträt ändern?
+@160 = ~Nur Claras Porträt nach der Rettung ändern~
+@161 = ~Alle Porträts von Clara ändern~
 
-1. Nur Claras Porträt nach der Rettung ändern
-
-2. Alle Porträts von Clara ändern
-
-Bitte wähle 1 oder 2~
+@162 = ~Diese Mod funktioniert nur mit BG2:EE / EET.~

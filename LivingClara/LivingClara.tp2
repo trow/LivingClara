@@ -1071,33 +1071,29 @@ REPLACE ~99999~ @83
 
 //BCaesar and Ratatoskr's Personal Rest Check Files (For all of them mods)
 PRINT @155 /*RestCheck Files: to help with all the joys of mod compatibility.*/
-ACTION_IF NOT FILE_EXISTS_IN_GAME ~YF_rcstp.spl~ THEN BEGIN
-COPY ~%MOD_FOLDER%/restcheck/YF_rcstp.spl~ ~override~
-EXTEND_BOTTOM ~baldur.bcs~ ~%MOD_FOLDER%/restcheck/player1dreamsSoA.baf~
-EXTEND_BOTTOM ~baldur25.bcs~ ~%MOD_FOLDER%/restcheck/player1dreamsToB.baf~
-EXTEND_BOTTOM ~aerie.bcs~ ~%MOD_FOLDER%/restcheck/_rc_aerie.baf~
-EXTEND_BOTTOM ~aeri25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_aeri25.baf~
-EXTEND_BOTTOM ~anomen.bcs~ ~%MOD_FOLDER%/restcheck/_rc_anomen.baf~
-EXTEND_BOTTOM ~dorn.bcs~ ~%MOD_FOLDER%/restcheck/_rc_dorn.baf~
-EXTEND_BOTTOM ~edwin.bcs~ ~%MOD_FOLDER%/restcheck/_rc_edwin.baf~
-EXTEND_BOTTOM ~haerdali.bcs~ ~%MOD_FOLDER%/restcheck/_rc_haerdali.baf~
-EXTEND_BOTTOM ~haer25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_haer25.baf~
-EXTEND_BOTTOM ~hexxat.bcs~ ~%MOD_FOLDER%/restcheck/_rc_hexxat.baf~
-EXTEND_BOTTOM ~hexxa25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_hexxa25.baf~
-EXTEND_BOTTOM ~imoen2.bcs~ ~%MOD_FOLDER%/restcheck/_rc_imoen2.baf~
-EXTEND_BOTTOM ~imoe25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_imoe25.baf~
-EXTEND_BOTTOM ~jaheira.bcs~ ~%MOD_FOLDER%/restcheck/_rc_jaheira.baf~
-EXTEND_BOTTOM ~keldorn.bcs~ ~%MOD_FOLDER%/restcheck/_rc_keldorn.baf~
-EXTEND_BOTTOM ~keld25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_keld25.baf~
-EXTEND_BOTTOM ~mazzy.bcs~ ~%MOD_FOLDER%/restcheck/_rc_mazzy.baf~
-EXTEND_BOTTOM ~nalia.bcs~ ~%MOD_FOLDER%/restcheck/_rc_nalia.baf~
-EXTEND_BOTTOM ~neer25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_neera25.baf~
-EXTEND_BOTTOM ~rasaad.bcs~ ~%MOD_FOLDER%/restcheck/_rc_rasaad.baf~
-EXTEND_BOTTOM ~sarev25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_sarev25.baf~
-EXTEND_BOTTOM ~viconia.bcs~ ~%MOD_FOLDER%/restcheck/_rc_viconia.baf~
-EXTEND_BOTTOM ~vico25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_vico25.baf~
-END
-
+EXTEND_BOTTOM ~baldur.bcs~ ~%MOD_FOLDER%/restcheck/player1dreamsSoA.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~baldur25.bcs~ ~%MOD_FOLDER%/restcheck/player1dreamsToB.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~aerie.bcs~ ~%MOD_FOLDER%/restcheck/_rc_aerie.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~aeri25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_aeri25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~anomen.bcs~ ~%MOD_FOLDER%/restcheck/_rc_anomen.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~dorn.bcs~ ~%MOD_FOLDER%/restcheck/_rc_dorn.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~edwin.bcs~ ~%MOD_FOLDER%/restcheck/_rc_edwin.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~haerdali.bcs~ ~%MOD_FOLDER%/restcheck/_rc_haerdali.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~haer25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_haer25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~hexxat.bcs~ ~%MOD_FOLDER%/restcheck/_rc_hexxat.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~hexxa25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_hexxa25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~imoen2.bcs~ ~%MOD_FOLDER%/restcheck/_rc_imoen2.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~imoe25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_imoe25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~jaheira.bcs~ ~%MOD_FOLDER%/restcheck/_rc_jaheira.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~keldorn.bcs~ ~%MOD_FOLDER%/restcheck/_rc_keldorn.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~keld25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_keld25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~mazzy.bcs~ ~%MOD_FOLDER%/restcheck/_rc_mazzy.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~nalia.bcs~ ~%MOD_FOLDER%/restcheck/_rc_nalia.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~neer25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_neera25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~rasaad.bcs~ ~%MOD_FOLDER%/restcheck/_rc_rasaad.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~sarev25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_sarev25.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~viconia.bcs~ ~%MOD_FOLDER%/restcheck/_rc_viconia.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~vico25.bcs~ ~%MOD_FOLDER%/restcheck/_rc_vico25.baf~ EVALUATE_BUFFER
 //Code to make Malchor Harpell not come back after you kill him.
 // ----- 修正 Malchor Harpell 的行为 -----
 // 修复一个潜在的 Bug：确保 Malchor Harpell 在被杀死后不会复活。
@@ -1136,68 +1132,34 @@ END
 
 COPY_EXISTING ~PEASF208.WAV~ ~override/OH102440.WAV~
 
-BEGIN @158 /*Optional BG2 Style Portrait for Clara*/
+// ----- 可选头像组件：1 = 只改获救后的克拉拉；2 = 连假赫克塞特一起改 -----
+BEGIN @160
+SUBCOMPONENT @158 /*Optional BG2 Style Portrait for Clara*/
 DESIGNATED 1 LABEL ~LivingClara-BG2_Style_Portrait~
 REQUIRE_COMPONENT ~LivingClara.tp2~ ~0~ @54 /*You must have the main mod installed.*/
 
-PRINT @159
-ACTION_READLN how
-OUTER_WHILE (!IS_AN_INT %how%) OR (%how% > 2) OR (%how% < 1) BEGIN
-	PRINT @159
-	ACTION_READLN how
-END
-
-ACTION_IF (%how% = 1) THEN BEGIN
-COPY ~%MOD_FOLDER%/characters/YF_ClarL.bmp~ ~override/YF_ClarL.bmp~ 
-COPY ~%MOD_FOLDER%/characters/YF_ClarM.bmp~ ~override/YF_ClarM.bmp~ 
-
-COPY_EXISTING ~YF_Clara.cre~ ~override/YF_Clara.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~YF_Cla25.cre~ ~override/YF_Cla25.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-
-	ACTION_IF FILE_EXISTS_IN_GAME ~bdclara.cre~ THEN BEGIN
-		COPY_EXISTING ~bdclara.cre~ ~override/bdclara.cre~
-		WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
-		WRITE_ASCII 0x3c ~YF_ClarL~ #8
+COPY ~%MOD_FOLDER%/characters/YF_ClarL.bmp~ ~override~
+     ~%MOD_FOLDER%/characters/YF_ClarM.bmp~ ~override~
+ACTION_FOR_EACH cre IN YF_Clara YF_Cla25 bdclara BEGIN
+	ACTION_IF FILE_EXISTS_IN_GAME ~%cre%.cre~ BEGIN
+		COPY_EXISTING ~%cre%.cre~ ~override~
+			WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
+			WRITE_ASCII 0x3c ~YF_ClarL~ #8
+		BUT_ONLY
 	END
 END
 
-ACTION_IF (%how% = 2) THEN BEGIN
-COPY ~%MOD_FOLDER%/characters/YF_ClarL.bmp~ ~override/YF_ClarL.bmp~ 
-COPY ~%MOD_FOLDER%/characters/YF_ClarM.bmp~ ~override/YF_ClarM.bmp~ 
+BEGIN @161
+SUBCOMPONENT @158
+DESIGNATED 2 LABEL ~LivingClara-BG2_Style_Portrait_All~
+REQUIRE_COMPONENT ~LivingClara.tp2~ ~0~ @54
 
-COPY_EXISTING ~YF_Clara.cre~ ~override/YF_Clara.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~YF_Cla25.cre~ ~override/YF_Cla25.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-
-COPY_EXISTING ~ohhfak8.cre~ ~override/ohhfak8.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~ohhfak9.cre~ ~override/ohhfak9.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~ohhfak10.cre~ ~override/ohhfak10.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~ohhfak11.cre~ ~override/ohhfak11.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~ohhfak13.cre~ ~override/ohhfak13.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-COPY_EXISTING ~ohhfak15.cre~ ~override/ohhfak15.cre~
- WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
- WRITE_ASCII 0x3c ~YF_ClarL~ #8
-
-	ACTION_IF FILE_EXISTS_IN_GAME ~bdclara.cre~ THEN BEGIN
-		COPY_EXISTING ~bdclara.cre~ ~override/bdclara.cre~
-		WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
-		WRITE_ASCII 0x3c ~YF_ClarM~ #8
+COPY ~%MOD_FOLDER%/characters/YF_ClarL.bmp~ ~override~
+     ~%MOD_FOLDER%/characters/YF_ClarM.bmp~ ~override~
+ACTION_FOR_EACH cre IN YF_Clara YF_Cla25 bdclara ohhfak8 ohhfak9 ohhfak10 ohhfak11 ohhfak13 ohhfak15 BEGIN
+	ACTION_IF FILE_EXISTS_IN_GAME ~%cre%.cre~ BEGIN
+		COPY_EXISTING ~%cre%.cre~ ~override~
+			WRITE_ASCII 0x34 ~YF_ClarM~ #8 //portraits
+			WRITE_ASCII 0x3c ~YF_ClarL~ #8
+		BUT_ONLY
 	END
-END

@@ -279,9 +279,7 @@ Váha: 0~
 @156 = ~Zjištěna specifická zlodějská sada – změna Kláry na zvláštního zloděje.~
 @157 = ~Specifická zlodějská sada nebyla zjištěna – Klářina sada zůstane Stínový tanečník.~
 @158 = ~Volitelný alternativní portrét Kláry ve stylu BG2~
-@159 = ~Změnit portrét Kláry?
+@160 = ~Změnit pouze portrét Kláry po záchraně (falešný Hexxat zůstává beze změny)~
+@161 = ~Změnit všechny portréty Kláry (změní se i falešný Hexxat)~
 
- 1. Změnit pouze portrét Kláry po záchraně (falešný Hexxat zůstává beze změny)
- 2. Změnit všechny portréty Kláry (změní se i falešný Hexxat)
-
- Prosím vyberte 1 nebo 2~
+@162 = ~Tento mod funguje pouze s BG2:EE / EET.~

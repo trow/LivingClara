@@ -314,10 +314,7 @@ Weight: 0~
 @156 = ~Specific thief kit detected - converting Clara to a special thief.~
 @157 = ~Specific thief kit not detected - Clara's kit will remain Shadowdancer.~
 @158 = ~Optional BG2 Style Portrait for Clara~
-@159 = ~Change Clara's portrait?
+@160 = ~Change only Clara's portrait after rescue~
+@161 = ~Change all of Clara's portraits~
 
-1.Change only Clara's portrait after rescue
-
-2.Change all of Clara's portraits
-
-Please choose 1 or 2~
+@162 = ~This mod only works on BG2:EE / EET.~
