@@ -1129,9 +1129,9 @@ EXTEND_TOP ~AR6200.bcs~ ~%MOD_FOLDER%/scripts/YF_AR6200X.baf~  //This script jus
 LAF HANDLE_AUDIO
         // 传递给函数的字符串变量，指定音频文件的路径。
   STR_VAR
-    audio_path = ~%MOD_FOLDER%/audio~// OGG 文件源路径
-    oggdec_path = ~%MOD_FOLDER%/audio~ // OGG 解码器路径 (可能未使用)
-    sox_path = ~%MOD_FOLDER%/audio~ // Sox 音频处理工具路径 (可能未使用)
+    audio_path = EVAL ~%MOD_FOLDER%/audio~// OGG 文件源路径
+    oggdec_path = EVAL ~%MOD_FOLDER%/lib~ // OGG 解码器路径
+    sox_path = EVAL ~%MOD_FOLDER%/lib~ // Sox 音频处理工具路径
 END
 
 COPY_EXISTING ~PEASF208.WAV~ ~override/OH102440.WAV~
