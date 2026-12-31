@@ -15,26 +15,6 @@ RESPONSE #100
 StartDialogNoSet(Player1)
 END
 
-//F	//Clara's script if Mazzy goes hostile.
-//	Global("YF_MazzyHostile","GLOBAL",4)
-//	InParty("YF_Clara") 
-//	!StateCheck("YF_Clara",CD_STATE_NOTVALID) 
-//HEN
-//	RESPONSE #100
-//	Hide()
-//	MakeUnselectable(999999)
-//ND 
-
-//IF	//Trigger for Clara leaving the party forever.
-//	Global("YF_ClaraLeavesForever","GLOBAL",1)
-//THEN
-//	RESPONSE #100
-//	SetGlobal("KickedOut","LOCALS",2)
-//	GivePartyAllEquipment()
-//	LeaveParty() 
-//	EscapeArea()
-//END
-
 
 //2nd Clara-Viconia Banter
 IF
@@ -340,19 +320,6 @@ ChangeGender(Myself,FEMALE)
 Polymorph(THIEF_FEMALE_HUMAN)
 SetGlobal("YF_ClaraGoesMale","GLOBAL",0)
 END
-
-
-//Aerie Wing Response
-//IF
-//	Global("YF_AerieWingResponse","GLOBAL",1)
-//	InParty("YF_Clara")
-//	!StateCheck("YF_Clara",CD_STATE_NOTVALID)
-//	Global("YF_ClaraWingResponse","GLOBAL",0)
-//	CombatCounter(0)
-//THEN 
-//	RESPONSE #100
-//	StartDialogNoSet(Player1)
-//END
 
 
 //Timer for Second/6th Mazzy-Clara Talk
