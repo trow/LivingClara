@@ -840,7 +840,7 @@ IF
 		AreaCheck("AR0020") // City Gates
 		AreaCheck("AR0300") //  The docks
 		AreaCheck("AR0400") // The slums
-		AreaCheck("AR0500 ") // Bridge district
+		AreaCheck("AR0500") // Bridge district
 		AreaCheck("AR0700") // Waukeen's Promenade
 		AreaCheck("AR0800") // Graveyard
 		AreaCheck("AR0900") // Temple District
