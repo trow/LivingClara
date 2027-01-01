@@ -64,16 +64,6 @@ THEN
 	SetGlobal("YF_restcheck","GLOBAL",1)
 END
 
-IF
-	Global("MRLoveTalk","GLOBAL",11)
-	Global("YF_MRLoveTalk11","GLOBAL",0)
-THEN
-	RESPONSE #100
-	SetGlobal("YF_restcheck","GLOBAL",2)
-	SetGlobal("YF_MRLoveTalk11","GLOBAL",1)
-END
-
-
 IF	//3rd Imoen Romance Mod Shadows of Amn Rest. EXTEND_BOTTOM ~imoen2.bcs~
 	See(Player1)
 	!ActuallyInCombat()
