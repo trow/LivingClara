@@ -64,11 +64,7 @@ To prevent the Cloak of Dragomir and Dragomir's Respite from going to waste afte
 **Installation Order:**
 - Install after [Saradas Magic for BG2](https://github.com/Spellhold-Studios/Saradas-Magic-BG2) for proper Crossmod interjections
 - Install after Anomen's extended plot component of [Hidden Adventures](https://github.com/Gitjas/hiddenadventure)  to avoid plot logic errors
-- To keep Clara's kit as Shadowdancer, install this mod before any of the kit mods listed below.
-  - Installing this mod after the Trickster kit from [The Artisan's Kitpack](https://github.com/TheArtisanBG/The-Artisan-s-Kitpack/) will change Clara's kit to Trickster.
-  - Installing this mod after the A7-Commoners Kit from Argent77's [Uncommon Commoners](https://github.com/Argent77/A7-Commoners), and without the Trickster kit installed, will change Clara's kit to Commoner.
-  - Installing this mod after the Seducer Kit from semiticgoddess's [Expanded Classes and Kits](https://forums.beamdog.com/discussion/77859/), and without the Trickster kit or the Commoner Kit installed, will change Clara's kit to Seducer.
-  - Installing this mod after the Charming Rogue from Jarno Mikkola's [Mega Mod Kits](https://www.shsforums.net/files/file/905-megamodkits/), and without the Trickster kit or the Seducer Kit or the Commoner Kit installed, will change Clara's kit to Charming Rogue.
+- Clara's kit is now chosen explicitly through this mod's kit-selection component. When installing this mod, if any of the following kits is already installed—the Trickster kit from [The Artisan's Kitpack](https://github.com/TheArtisanBG/The-Artisan-s-Kitpack/), the Commoner kit from Argent77's [Uncommon Commoners](https://github.com/Argent77/A7-Commoners), the Seducer kit from semiticgoddess's [Expanded Classes and Kits](https://forums.beamdog.com/discussion/77859/), or the Charming Rogue kit from Jarno Mikkola's [Mega Mod Kits](https://www.shsforums.net/files/file/905-megamodkits/)—you can select any one of the available kits as Clara's kit. Otherwise, Clara will retain her default Shadowdancer kit.
 - On EET installations: install before EET_End
 
 **Known Issue:**

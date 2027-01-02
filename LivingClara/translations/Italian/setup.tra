@@ -274,3 +274,19 @@ Peso: 0~
 @161 = ~Cambiare tutti i ritratti di Clara~
 
 @162 = ~Questa mod funziona solo con BG2:EE / EET.~
+
+@1700 = ~Selezione del kit di Clara~
+@1701 = ~Seducer (richiede ExpandedClasses: Seducer Kit for Thieves)~
+@1702 = ~A7-Commoner (richiede A7-Commoners)~
+@1703 = ~Trickster (richiede Artisan's Kitpack: Trickster)~
+@1704 = ~Charming Rogue (richiede MegaModKits)~
+@1705 = ~Living Clara: nessun mod di kit compatibile rilevato; il kit di Clara resterà Shadowdancer.
+Installa almeno uno dei seguenti prima di installare questo componente:
+  - ExpandedClasses.tp2  (Seducer Kit for Thieves, componente 8)
+  - A7-Commoners.tp2     (componente 1)
+  - Setup-ArtisansKitpack.tp2 (Trickster, componente 7003)
+  - MEGAMODKITS.tp2      (Charming Rogue, componente 1)~
+@1706 = ~Seducer Kit for Thieves non è installato (ExpandedClasses.tp2, componente 8)~
+@1707 = ~A7-Commoners non è installato (componente 1)~
+@1708 = ~Artisan's Kitpack Trickster non è installato (componente 7003)~
+@1709 = ~MegaModKits Charming Rogue non è installato (componente 1)~
