@@ -284,18 +284,18 @@ Váha: 0~
 
 @162 = ~Tento mod funguje pouze s BG2:EE / EET.~
 
-@1700 = ~Výběr kitu Clary~
-@1701 = ~Seducer (vyžaduje ExpandedClasses: Seducer Kit for Thieves)~
-@1702 = ~A7-Commoner (vyžaduje A7-Commoners)~
-@1703 = ~Trickster (vyžaduje Artisan's Kitpack: Trickster)~
-@1704 = ~Charming Rogue (vyžaduje MegaModKits)~
-@1705 = ~Living Clara: Nebyl zjištěn žádný kompatibilní mod kitů; kit Clary zůstane Shadowdancer.
-Před instalací této komponenty nainstalujte alespoň jednu z následujících:
+@1700 = ~Výběr kitu pro Kláru~
+@1701 = ~Seducer (z ExpandedClasses: Seducer Kit for Thieves)~
+@1702 = ~A7-Commoner (z A7-Commoners)~
+@1703 = ~Trickster (z Artisan's Kitpack: Trickster)~
+@1704 = ~Charming Rogue (z MegaModKits)~
+@1705 = ~Living Clara: Nebyl zjištěn žádný kompatibilní kit mod; kit Kláry zůstane Shadowdancer.
+Před instalací této komponenty je nutné nainstalovat alespoň jeden z následujících:
   - ExpandedClasses.tp2  (Seducer Kit for Thieves, komponenta 8)
   - A7-Commoners.tp2     (komponenta 1)
   - Setup-ArtisansKitpack.tp2 (Trickster, komponenta 7003)
   - MEGAMODKITS.tp2      (Charming Rogue, komponenta 1)~
-@1706 = ~Seducer Kit for Thieves není nainstalován (ExpandedClasses.tp2, komponenta 8)~
-@1707 = ~A7-Commoners není nainstalován (komponenta 1)~
-@1708 = ~Artisan's Kitpack Trickster není nainstalován (komponenta 7003)~
-@1709 = ~MegaModKits Charming Rogue není nainstalován (komponenta 1)~
+@1706 = ~Není nainstalována komponenta Seducer Kit for Thieves (ExpandedClasses.tp2, komponenta 8)~
+@1707 = ~Není nainstalována komponenta A7-Commoners (komponenta 1)~
+@1708 = ~Není nainstalována komponenta Artisan's Kitpack Trickster (komponenta 7003)~
+@1709 = ~Není nainstalována komponenta MegaModKits Charming Rogue (komponenta 1)~

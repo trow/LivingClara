@@ -292,18 +292,18 @@ Gewicht: 0~
 
 @162 = ~Diese Mod funktioniert nur mit BG2:EE / EET.~
 
-@1700 = ~Claras Kit-Auswahl~
-@1701 = ~Seducer (erfordert ExpandedClasses: Seducer Kit for Thieves)~
-@1702 = ~A7-Commoner (erfordert A7-Commoners)~
-@1703 = ~Trickster (erfordert Artisan's Kitpack: Trickster)~
-@1704 = ~Charming Rogue (erfordert MegaModKits)~
+@1700 = ~Auswahl des Kits für Clara~
+@1701 = ~Seducer (aus ExpandedClasses: Seducer Kit for Thieves)~
+@1702 = ~A7-Commoner (aus A7-Commoners)~
+@1703 = ~Trickster (aus Artisan's Kitpack: Trickster)~
+@1704 = ~Charming Rogue (aus MegaModKits)~
 @1705 = ~Living Clara: Kein kompatibles Kit-Mod erkannt; Claras Kit bleibt Shadowdancer.
-Installiere mindestens eines der folgenden, bevor du diese Komponente installierst:
+Vor der Installation dieser Komponente muss mindestens eines der Folgenden installiert werden:
   - ExpandedClasses.tp2  (Seducer Kit for Thieves, Komponente 8)
   - A7-Commoners.tp2     (Komponente 1)
   - Setup-ArtisansKitpack.tp2 (Trickster, Komponente 7003)
   - MEGAMODKITS.tp2      (Charming Rogue, Komponente 1)~
-@1706 = ~Seducer Kit for Thieves ist nicht installiert (ExpandedClasses.tp2, Komponente 8)~
-@1707 = ~A7-Commoners ist nicht installiert (Komponente 1)~
-@1708 = ~Artisan's Kitpack Trickster ist nicht installiert (Komponente 7003)~
-@1709 = ~MegaModKits Charming Rogue ist nicht installiert (Komponente 1)~
+@1706 = ~Komponente Seducer Kit for Thieves (ExpandedClasses.tp2, Komponente 8) ist nicht installiert~
+@1707 = ~Komponente A7-Commoners (Komponente 1) ist nicht installiert~
+@1708 = ~Komponente Artisan's Kitpack Trickster (Komponente 7003) ist nicht installiert~
+@1709 = ~Komponente MegaModKits Charming Rogue (Komponente 1) ist nicht installiert~

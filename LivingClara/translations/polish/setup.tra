@@ -272,17 +272,17 @@ Waga: 0~
 @162 = ~Ten mod działa tylko z BG2:EE / EET.~
 
 @1700 = ~Wybór kitu Clary~
-@1701 = ~Seducer (wymaga ExpandedClasses: Seducer Kit for Thieves)~
-@1702 = ~A7-Commoner (wymaga A7-Commoners)~
-@1703 = ~Trickster (wymaga Artisan's Kitpack: Trickster)~
-@1704 = ~Charming Rogue (wymaga MegaModKits)~
-@1705 = ~Living Clara: nie wykryto żadnego zgodnego moda kitów; kit Clary pozostanie Shadowdancer.
-Przed instalacją tego komponentu zainstaluj co najmniej jeden z poniższych:
+@1701 = ~Seducer (z ExpandedClasses: Seducer Kit for Thieves)~
+@1702 = ~A7-Commoner (z A7-Commoners)~
+@1703 = ~Trickster (z Artisan's Kitpack: Trickster)~
+@1704 = ~Charming Rogue (z MegaModKits)~
+@1705 = ~Living Clara: Nie wykryto żadnego kompatybilnego moda kitów; kit Clary pozostanie Shadowdancer.
+Przed instalacją tego komponentu należy zainstalować co najmniej jeden z poniższych:
   - ExpandedClasses.tp2  (Seducer Kit for Thieves, komponent 8)
   - A7-Commoners.tp2     (komponent 1)
   - Setup-ArtisansKitpack.tp2 (Trickster, komponent 7003)
   - MEGAMODKITS.tp2      (Charming Rogue, komponent 1)~
-@1706 = ~Seducer Kit for Thieves nie jest zainstalowany (ExpandedClasses.tp2, komponent 8)~
-@1707 = ~A7-Commoners nie jest zainstalowany (komponent 1)~
-@1708 = ~Artisan's Kitpack Trickster nie jest zainstalowany (komponent 7003)~
-@1709 = ~MegaModKits Charming Rogue nie jest zainstalowany (komponent 1)~
+@1706 = ~Komponent Seducer Kit for Thieves (ExpandedClasses.tp2, komponent 8) nie jest zainstalowany~
+@1707 = ~Komponent A7-Commoners (komponent 1) nie jest zainstalowany~
+@1708 = ~Komponent Artisan's Kitpack Trickster (komponent 7003) nie jest zainstalowany~
+@1709 = ~Komponent MegaModKits Charming Rogue (komponent 1) nie jest zainstalowany~

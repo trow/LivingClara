@@ -315,17 +315,17 @@ THAC0: +3
 @162 = ~Этот мод работает только с BG2:EE / EET.~
 
 @1700 = ~Выбор кита Клары~
-@1701 = ~Seducer (требуется ExpandedClasses: Seducer Kit for Thieves)~
-@1702 = ~A7-Commoner (требуется A7-Commoners)~
-@1703 = ~Trickster (требуется Artisan's Kitpack: Trickster)~
-@1704 = ~Charming Rogue (требуется MegaModKits)~
+@1701 = ~Seducer (из ExpandedClasses: Seducer Kit for Thieves)~
+@1702 = ~A7-Commoner (из A7-Commoners)~
+@1703 = ~Trickster (из Artisan's Kitpack: Trickster)~
+@1704 = ~Charming Rogue (из MegaModKits)~
 @1705 = ~Living Clara: совместимый мод китов не обнаружен; кит Клары останется Shadowdancer.
-Перед установкой этого компонента установите хотя бы один из следующих:
+Перед установкой этого компонента необходимо установить хотя бы один из следующих:
   - ExpandedClasses.tp2  (Seducer Kit for Thieves, компонент 8)
   - A7-Commoners.tp2     (компонент 1)
   - Setup-ArtisansKitpack.tp2 (Trickster, компонент 7003)
   - MEGAMODKITS.tp2      (Charming Rogue, компонент 1)~
-@1706 = ~Seducer Kit for Thieves не установлен (ExpandedClasses.tp2, компонент 8)~
-@1707 = ~A7-Commoners не установлен (компонент 1)~
-@1708 = ~Artisan's Kitpack Trickster не установлен (компонент 7003)~
-@1709 = ~MegaModKits Charming Rogue не установлен (компонент 1)~
+@1706 = ~Компонент Seducer Kit for Thieves (ExpandedClasses.tp2, компонент 8) не установлен~
+@1707 = ~Компонент A7-Commoners (компонент 1) не установлен~
+@1708 = ~Компонент Artisan's Kitpack Trickster (компонент 7003) не установлен~
+@1709 = ~Компонент MegaModKits Charming Rogue (компонент 1) не установлен~

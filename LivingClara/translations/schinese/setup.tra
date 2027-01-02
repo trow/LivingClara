@@ -291,18 +291,18 @@
 @162 = ~本模组只能安装在BG2:EE / EET上。~
 
 @1700 = ~克拉拉宗派选择~
-@1701 = ~Seducer（需要 ExpandedClasses：Seducer Kit for Thieves）~
-@1702 = ~A7-Commoner（需要 A7-Commoners）~
-@1703 = ~Trickster（需要 Artisan's Kitpack：Trickster）~
-@1704 = ~Charming Rogue（需要 MegaModKits）~
+@1701 = ~Seducer（来自ExpandedClasses：Seducer Kit for Thieves）~
+@1702 = ~A7-Commoner（来自A7-Commoners）~
+@1703 = ~Trickster（来自Artisan's Kitpack：Trickster）~
+@1704 = ~Charming Rogue（来自MegaModKits）~
 @1705 = ~Living Clara: 未检测到任何兼容的宗派 mod，克拉拉的宗派将保持为影舞者。
 需要至少安装以下一个后再安装本组件：
-  - ExpandedClasses.tp2  (Seducer Kit for Thieves, 组件 8)
-  - A7-Commoners.tp2     (组件 1)
-  - Setup-ArtisansKitpack.tp2 (Trickster, 组件 7003)
-  - MEGAMODKITS.tp2      (Charming Rogue, 组件 1)~
+  - ExpandedClasses.tp2  (Seducer Kit for Thieves, 组件8)
+  - A7-Commoners.tp2     (组件1)
+  - Setup-ArtisansKitpack.tp2 (Trickster, 组件7003)
+  - MEGAMODKITS.tp2      (Charming Rogue, 组件1)~
   
-@1706 = ~未安装Seducer Kit for Thieves (ExpandedClasses.tp2, 组件 8)~
-@1707 = ~未安装A7-Commoners (组件 1)~
-@1708 = ~未安装Artisan's Kitpack Trickster (组件 7003)~
-@1709 = ~未安装MegaModKits Charming Rogue (组件 1)~
+@1706 = ~未安装Seducer Kit for Thieves (ExpandedClasses.tp2, 组件8)~
+@1707 = ~未安装A7-Commoners (组件1)~
+@1708 = ~未安装Artisan's Kitpack Trickster (组件7003)~
+@1709 = ~未安装MegaModKits Charming Rogue (组件1)~
